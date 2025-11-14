@@ -1,0 +1,50 @@
+{
+  "title": "Anatomía Radiológica",
+  "questions": [
+    {
+      "value": 200,
+      "prompt": "Hueso que conforma la mayor parte de la bóveda craneal visible en proyección PA de cráneo.",
+      "answer": "Hueso frontal",
+      "options": ["Hueso frontal", "Hueso occipital", "Hueso esfenoides", "Hueso parietal"],
+      "correctIndex": 0,
+      "hint": "Región anterior",
+      "image": ""
+    },
+    {
+      "value": 400,
+      "prompt": "Estructura radiológica que separa el tórax del abdomen.",
+      "answer": "Diafragma",
+      "options": ["Diafragma", "Mediastino", "Peritoneo", "Pleura"],
+      "correctIndex": 0,
+      "hint": "Músculo respiratorio",
+      "image": ""
+    },
+    {
+      "value": 600,
+      "prompt": "Región anatómica donde se observa el hilio pulmonar.",
+      "answer": "Mediastino medio",
+      "options": ["Ápices pulmonares", "Mediastino medio", "Base pulmonar", "Campos laterales"],
+      "correctIndex": 1,
+      "hint": "Entrada de vasos y bronquios",
+      "image": ""
+    },
+    {
+      "value": 800,
+      "prompt": "Hueso largo del miembro superior que se visualiza completo en una proyección AP de brazo.",
+      "answer": "Húmero",
+      "options": ["Húmero", "Radio", "Cúbito", "Clavícula"],
+      "correctIndex": 0,
+      "hint": "Articula con la escápula",
+      "image": ""
+    },
+    {
+      "value": 1000,
+      "prompt": "Estructuras que conforman la articulación tibiofemoral.",
+      "answer": "Fémur, tibia y meniscos",
+      "options": ["Fémur y peroné", "Fémur y tibia", "Fémur, tibia y meniscos", "Tibia y rótula"],
+      "correctIndex": 2,
+      "hint": "Aporta estabilidad articular",
+      "image": ""
+    }
+  ]
+}

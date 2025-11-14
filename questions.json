@@ -1,0 +1,392 @@
+{
+  "event": "JORNADA DE SALUD - RADIOLOGÍA - FACULTAR",
+  "categories": [
+    {
+      "title": "Anatomía Radiológica",
+      "questions": [
+        {
+          "value": 200,
+          "prompt": "Hueso que conforma la mayor parte de la bóveda craneal visible en proyección PA de cráneo.",
+          "answer": "Hueso frontal",
+          "options": [
+            "Hueso frontal",
+            "Hueso occipital",
+            "Hueso esfenoides",
+            "Hueso parietal"
+          ],
+          "correctIndex": 0,
+          "hint": "Región anterior",
+          "image": ""
+        },
+        {
+          "value": 400,
+          "prompt": "Estructura radiológica que separa el tórax del abdomen.",
+          "answer": "Diafragma",
+          "options": [
+            "Diafragma",
+            "Mediastino",
+            "Peritoneo",
+            "Pleura"
+          ],
+          "correctIndex": 0,
+          "hint": "Músculo respiratorio",
+          "image": ""
+        },
+        {
+          "value": 600,
+          "prompt": "Región anatómica donde se observa el hilio pulmonar.",
+          "answer": "Mediastino medio",
+          "options": [
+            "Ápices pulmonares",
+            "Mediastino medio",
+            "Base pulmonar",
+            "Campos laterales"
+          ],
+          "correctIndex": 1,
+          "hint": "Entrada de vasos y bronquios",
+          "image": ""
+        },
+        {
+          "value": 800,
+          "prompt": "Hueso largo del miembro superior que se visualiza completo en una proyección AP de brazo.",
+          "answer": "Húmero",
+          "options": [
+            "Húmero",
+            "Radio",
+            "Cúbito",
+            "Clavícula"
+          ],
+          "correctIndex": 0,
+          "hint": "Articula con la escápula",
+          "image": ""
+        },
+        {
+          "value": 1000,
+          "prompt": "Estructuras que conforman la articulación tibiofemoral.",
+          "answer": "Fémur, tibia y meniscos",
+          "options": [
+            "Fémur y peroné",
+            "Fémur y tibia",
+            "Fémur, tibia y meniscos",
+            "Tibia y rótula"
+          ],
+          "correctIndex": 2,
+          "hint": "Aporta estabilidad articular",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "title": "Física",
+      "questions": [
+        {
+          "value": 200,
+          "prompt": "Partícula que constituye el haz primario de rayos X.",
+          "answer": "Fotón",
+          "options": [
+            "Electrón",
+            "Protón",
+            "Fotón",
+            "Neutrón"
+          ],
+          "correctIndex": 2,
+          "hint": "No tiene masa",
+          "image": ""
+        },
+        {
+          "value": 400,
+          "prompt": "Factor que controla la energía del haz de rayos X.",
+          "answer": "kVp",
+          "options": [
+            "mAs",
+            "kVp",
+            "Tiempo de exposición",
+            "Distancia foco-película"
+          ],
+          "correctIndex": 1,
+          "hint": "Penetración",
+          "image": ""
+        },
+        {
+          "value": 600,
+          "prompt": "Tipo de interacción predominante en tejidos blandos a energías diagnósticas.",
+          "answer": "Efecto Compton",
+          "options": [
+            "Efecto fotoeléctrico",
+            "Efecto Compton",
+            "Producción de pares",
+            "Dispersión Rayleigh"
+          ],
+          "correctIndex": 1,
+          "hint": "Causa radiación dispersa",
+          "image": ""
+        },
+        {
+          "value": 800,
+          "prompt": "Componente del equipo que acelera los electrones hacia el ánodo.",
+          "answer": "Diferencia de potencial (kV)",
+          "options": [
+            "Filamento",
+            "Rotación del ánodo",
+            "Diferencia de potencial (kV)",
+            "Envoltura de vidrio"
+          ],
+          "correctIndex": 2,
+          "hint": "Genera energía cinética",
+          "image": ""
+        },
+        {
+          "value": 1000,
+          "prompt": "Material del blanco donde se producen los rayos X en la mayoría de los equipos.",
+          "answer": "Tungsteno",
+          "options": [
+            "Molibdeno",
+            "Titanio",
+            "Tungsteno",
+            "Aluminio"
+          ],
+          "correctIndex": 2,
+          "hint": "Alto punto de fusión",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "title": "Protección Radiológica",
+      "questions": [
+        {
+          "value": 200,
+          "prompt": "Principio fundamental de protección radiológica.",
+          "answer": "ALARA",
+          "options": [
+            "ALARA",
+            "AXIAL",
+            "RADAR",
+            "MELAS"
+          ],
+          "correctIndex": 0,
+          "hint": "Minimizar exposición",
+          "image": ""
+        },
+        {
+          "value": 400,
+          "prompt": "Unidad equivalente que considera el tipo de radiación.",
+          "answer": "Sievert (Sv)",
+          "options": [
+            "Gray (Gy)",
+            "Sievert (Sv)",
+            "Becquerel (Bq)",
+            "Coulomb/kg"
+          ],
+          "correctIndex": 1,
+          "hint": "Efecto biológico",
+          "image": ""
+        },
+        {
+          "value": 600,
+          "prompt": "Elemento de blindaje más utilizado en indumentaria de protección.",
+          "answer": "Plomo",
+          "options": [
+            "Plástico",
+            "Madera",
+            "Plomo",
+            "Vidrio"
+          ],
+          "correctIndex": 2,
+          "hint": "Alto número atómico",
+          "image": ""
+        },
+        {
+          "value": 800,
+          "prompt": "Distancia mínima recomendada al paciente durante exposiciones portátiles.",
+          "answer": "2 metros",
+          "options": [
+            "0,5 metros",
+            "1 metro",
+            "2 metros",
+            "4 metros"
+          ],
+          "correctIndex": 2,
+          "hint": "Regla de distancia",
+          "image": ""
+        },
+        {
+          "value": 1000,
+          "prompt": "Tipo de efecto biológico que NO tiene umbral.",
+          "answer": "Efectos estocásticos",
+          "options": [
+            "Efectos determinísticos",
+            "Efectos estocásticos",
+            "Efectos somáticos",
+            "Efectos tisulares"
+          ],
+          "correctIndex": 1,
+          "hint": "Probabilístico",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "title": "Proyecciones Radiográficas",
+      "questions": [
+        {
+          "value": 200,
+          "prompt": "Proyección estándar para tórax adulto.",
+          "answer": "PA",
+          "options": [
+            "AP",
+            "PA",
+            "Lateral",
+            "Oblicua"
+          ],
+          "correctIndex": 1,
+          "hint": "Disminuye aumento cardíaco",
+          "image": ""
+        },
+        {
+          "value": 400,
+          "prompt": "Posición utilizada para visualizar líquido pleural.",
+          "answer": "Decúbito lateral",
+          "options": [
+            "AP sentado",
+            "Decúbito lateral",
+            "Lordótica",
+            "Erecto PA"
+          ],
+          "correctIndex": 1,
+          "hint": "Niveles hidroaéreos",
+          "image": ""
+        },
+        {
+          "value": 600,
+          "prompt": "Proyección apropiada para evaluar el escafoides.",
+          "answer": "PA con desviación cubital",
+          "options": [
+            "AP de muñeca",
+            "PA con desviación cubital",
+            "Lateral estricta",
+            "Oblicua interna"
+          ],
+          "correctIndex": 1,
+          "hint": "Destaca cortical",
+          "image": ""
+        },
+        {
+          "value": 800,
+          "prompt": "Distancia foco-película típica en proyección de tórax PA.",
+          "answer": "180 cm",
+          "options": [
+            "100 cm",
+            "120 cm",
+            "150 cm",
+            "180 cm"
+          ],
+          "correctIndex": 3,
+          "hint": "Evita magnificación",
+          "image": ""
+        },
+        {
+          "value": 1000,
+          "prompt": "Proyección recomendada para analizar la articulación acromioclavicular bilateral.",
+          "answer": "AP con y sin carga",
+          "options": [
+            "AP simple",
+            "Lateral Y",
+            "AP con y sin carga",
+            "Axial supraspinatus"
+          ],
+          "correctIndex": 2,
+          "hint": "Comparativa",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "title": "Procesamiento e Imagen Digital",
+      "questions": [
+        {
+          "value": 200,
+          "prompt": "Sistema digital que usa placas de fósforo fotoestimulable.",
+          "answer": "CR",
+          "options": [
+            "CR",
+            "DR",
+            "TC",
+            "RM"
+          ],
+          "correctIndex": 0,
+          "hint": "Lectura láser",
+          "image": ""
+        },
+        {
+          "value": 400,
+          "prompt": "Parámetro que indica la relación señal-ruido en imagen digital.",
+          "answer": "SNR",
+          "options": [
+            "LUT",
+            "SNR",
+            "MTF",
+            "EI"
+          ],
+          "correctIndex": 1,
+          "hint": "Más alto = mejor imagen",
+          "image": ""
+        },
+        {
+          "value": 600,
+          "prompt": "Artefacto común asociado a mala colimación en DR.",
+          "answer": "Rescaling incorrecto del histograma",
+          "options": [
+            "Pixel muerto",
+            "Rescaling incorrecto del histograma",
+            "Blur por movimiento",
+            "Aliasing por baja resolución"
+          ],
+          "correctIndex": 1,
+          "hint": "Margen incorrecto detectado",
+          "image": ""
+        },
+        {
+          "value": 800,
+          "prompt": "Función que ajusta el brillo y contraste en sistemas digitales.",
+          "answer": "LUT (Look Up Table)",
+          "options": [
+            "Histogram Stretch",
+            "MTF",
+            "LUT (Look Up Table)",
+            "DQE"
+          ],
+          "correctIndex": 2,
+          "hint": "Curva de transformación",
+          "image": ""
+        },
+        {
+          "value": 1000,
+          "prompt": "Índice utilizado para evaluar exposición en equipos digitales.",
+          "answer": "EI (Exposure Index)",
+          "options": [
+            "DQE",
+            "EI (Exposure Index)",
+            "SNR",
+            "kVp"
+          ],
+          "correctIndex": 1,
+          "hint": "Indica si hubo sobreexposición o subexposición",
+          "image": ""
+        }
+      ]
+    }
+  ],
+  "finalJeopardy": {
+    "prompt": "Principio que resume la filosofía general de protección radiológica en diagnóstico por imágenes.",
+    "answer": "ALARA",
+    "options": [
+      "ALARA",
+      "RADAR",
+      "MELAS",
+      "PROTEC"
+    ],
+    "correctIndex": 0,
+    "hint": "Minimizar exposición innecesaria"
+  }
+}
